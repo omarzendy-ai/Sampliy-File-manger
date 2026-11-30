@@ -36,6 +36,4 @@ Instead of heavy animations or cluttered toolbars, it automatically samples your
 
 > 💡 *Tip: Replace the placeholder below with a screenshot of SimpleFM running on your desktop (`![SimpleFM Screenshot](screenshot.png)`).*
 
-```text
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/82b4df79-c2e3-44ce-9212-b645dc5b0ad8" />
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7859579b-8c67-49aa-a3f0-48416eb9c48f" />
