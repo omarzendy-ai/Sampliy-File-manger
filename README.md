@@ -37,12 +37,5 @@ Instead of heavy animations or cluttered toolbars, it automatically samples your
 > 💡 *Tip: Replace the placeholder below with a screenshot of SimpleFM running on your desktop (`![SimpleFM Screenshot](screenshot.png)`).*
 
 ```text
-+-------------------------------------------------------------------+
-| ☰  ◀  ▶  ▲  |  ~/Downloads                    🔍   +  Name↑  ▣  ⋮ |
-+-------------+-----------------------------------------------------+
-|  Recent     |  📁 Projects                  4 items    Today      |
-|  Home       |  📁 Wallpapers               18 items    Yesterday  |
-|  Downloads  |  📄 notes.md                  4.2 KB     12:30 PM   |
-|  Bookmarks  |  📦 archive.tar.zst          142.0 MB    Nov 28     |
-|  Trash      |                                                     |
-+-------------+-----------------------------------------------------+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/82b4df79-c2e3-44ce-9212-b645dc5b0ad8" />
+
